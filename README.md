@@ -125,23 +125,7 @@ Current status:
 
 The Week 1 ER diagram is documented in [docs/week1-er-diagram.md](docs/week1-er-diagram.md).
 
-## Screenshots
 
-### POST `/api/orders`
-
-![POST /api/orders](backend/post%20orders.png)
-
-### GET `/api/wallets`
-
-![GET /api/wallets](backend/get%20wallets.png)
-
-### GET `/api/users`
-
-![GET /api/users](backend/get%20users.png)
-
-### GET `/api/orders`
-
-![GET /api/orders](backend/get%20orders.png)
 ### Conclusion
 
 Week 1 established a solid backend foundation for the OpenEx crypto exchange simulation platform. The project now has working domain entities, repositories, services, REST APIs, PostgreSQL persistence, DTO-based request and response handling, and a functional STOMP/WebSocket layer. Redis caching has been integrated in code but still requires a running Redis instance to be considered fully operational in a local environment.
